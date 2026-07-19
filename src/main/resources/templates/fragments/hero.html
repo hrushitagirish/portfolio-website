@@ -1,0 +1,127 @@
+<!-- fragments/hero.html -->
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<th:block th:fragment="hero-section">
+
+    <section class="hero" id="home">
+
+        <div class="hero-background"></div>
+
+        <div class="container hero-container">
+
+            <!-- Hero Content -->
+
+            <div class="hero-content">
+
+                <div class="hero-greeting">
+                    Hi there, I'm
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="gradient-text">Hrushita G</span>
+                </h1>
+
+                <h2 class="hero-subtitle">
+                    Information Science Undergraduate 
+                </h2>
+
+                <p class="hero-description">
+                    Information Science undergraduate with a strong foundation in Java, Problem-solving, and Web Development. Passionate about building software solutions and automation tools with hands-on experience in responsive web applications. Seeking Software Development internship opportunities to apply technical and problem-solving skills while contributing to real-world projects.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        View My Projects
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <!-- Social Links -->
+
+                <div class="social-links">
+
+                    <!-- Phone -->
+
+                    <a href="tel:+919620964128" class="social-link">
+                        <i class="fas fa-phone-alt"></i>
+                    </a>
+
+                    <!-- Email -->
+
+                    <a href="mailto:hrushitagirish@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+
+                    <!-- LinkedIn -->
+
+                    <a href="https://www.linkedin.com/in/hrushita-g-751a15374?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                       target="_blank"
+                       class="social-link">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <!-- GitHub -->
+
+                    <a href="https://github.com/hrushitagirish"
+                       target="_blank"
+                       class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Hero Image -->
+
+            <div class="hero-visual">
+
+                <div class="hero-visual-inner">
+
+                    <div class="hero-visual-frame">
+
+                        <!-- Replace with your image -->
+
+                        <img src="/images/hrushita.png"
+                             alt="Hrushita G"
+                             style="width:90%;
+                                    height:90%;
+                                    object-fit:cover;
+                                    border-radius:15px;">
+
+                    </div>
+
+                    <div class="hero-visual-frame"></div>
+
+                    <div class="hero-visual-frame"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Scroll Indicator -->
+
+        <div class="scroll-indicator">
+
+            <span>Scroll Down</span>
+
+            <div class="scroll-indicator-line">
+                <div class="scroll-indicator-dot"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+</th:block>
+
+</html>
